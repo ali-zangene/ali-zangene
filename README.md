@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://codip.ir"><img src="https://img.shields.io/badge/Website-codip.ir-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://xtrim.codip.ir"><img src="https://img.shields.io/badge/Portfolio-Xtrim-1b0b38?style=for-the-badge&logo=figma&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:codip129@atomicmail.io"><img src="https://img.shields.io/badge/Email-codip129%40atomicmail.io-e11d2e?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <a href="https://xtrim.codip.ir"><img src="https://img.shields.io/badge/WordPress_Theme-Xtrim-1b0b38?style=for-the-badge&logo=figma&logoColor=white" alt="Xtrim WordPress theme"/></a>
+  <a href="mailto:ali@codip.ir"><img src="https://img.shields.io/badge/Email-ali%40codip.ir-e11d2e?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
 </p>
 
 ## About me
@@ -32,7 +32,7 @@ I'm **Ali Zangene**, a web designer and developer from Iran. I design and build 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [SyncLink KVM](https://github.com/ali-zangene/mouse) | Offline, zero-internet, end-to-end encrypted mouse/keyboard/clipboard sharing between two computers | Rust · Tauri v2 · X25519 · ChaCha20-Poly1305 |
-| [Xtrim](https://xtrim.codip.ir) | Portfolio WordPress theme with dark/light modes and motion-rich demos | WordPress · UI/UX |
+| [Xtrim](https://xtrim.codip.ir) | A WordPress theme I built — portfolio-style demos, dark/light modes, motion-rich sections | WordPress Theme · UI/UX |
 | [Codip](https://codip.ir) | Design & development blog and studio site | WordPress · SEO |
 
 ## Toolbox
