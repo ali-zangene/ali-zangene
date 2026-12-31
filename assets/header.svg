@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f051d"/>
+      <stop offset="0.55" stop-color="#1b0b38"/>
+      <stop offset="1" stop-color="#2a1060"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#e11d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#7c3aed" stroke-opacity="0.25">
+    <circle cx="1050" cy="40" r="150"/>
+    <circle cx="1050" cy="40" r="105"/>
+    <circle cx="1050" cy="40" r="60"/>
+    <circle cx="90" cy="300" r="110"/>
+    <circle cx="90" cy="300" r="70"/>
+  </g>
+  <rect x="70" y="64" width="64" height="6" rx="3" fill="url(#accent)"/>
+  <text x="70" y="140" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="800" fill="#ffffff">Ali Zangene</text>
+  <text x="72" y="190" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" fill="#c9b8ff">Web Designer &amp; Developer — UI, Motion, WordPress</text>
+  <text x="72" y="238" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#9d8fd0">I build fast, beautiful websites and tools that feel alive.</text>
+  <g font-family="'Segoe UI',Arial,sans-serif" font-size="16" fill="#ffffff">
+    <rect x="70" y="262" width="118" height="34" rx="17" fill="#7c3aed"/>
+    <text x="129" y="285" text-anchor="middle">codip.ir</text>
+    <rect x="200" y="262" width="128" height="34" rx="17" fill="none" stroke="#7c3aed"/>
+    <text x="264" y="285" text-anchor="middle">UI / Motion</text>
+    <rect x="340" y="262" width="132" height="34" rx="17" fill="none" stroke="#e11d2e"/>
+    <text x="406" y="285" text-anchor="middle">WordPress</text>
+  </g>
+</svg>
