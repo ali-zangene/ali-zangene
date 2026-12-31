@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Ali Zangene — Web Designer and Developer" width="100%"/>
+  <img src="./assets/pixel-studio.svg" alt="Ali Zangene — Codip pixel studio" width="100%"/>
 </p>
 
 <p align="center">
