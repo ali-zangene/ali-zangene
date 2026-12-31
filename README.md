@@ -1,4 +1,4 @@
-<img src="./assets/codip-header.svg" alt="CODIP — Ali Zangene, WordPress, Elementor, PHP, Rust, UI/UX" width="100%"/>
+<img src="./assets/codip-header.svg" alt="CODIP — Ali Zangene, Full-Stack Developer, Rust, PHP, UI/UX" width="100%"/>
 
 Full-Stack Developer from Iran. I build products and interfaces where the design carries the product — RTL and Persian-first, motion where it earns its place. PHP on the web, Rust on the desktop, UI/UX through all of it.
 
